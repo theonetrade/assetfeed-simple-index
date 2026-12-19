@@ -262,7 +262,3 @@ index_assetfeed.parquet   what fetch_index.py writes: date, coin, value
 prices_1h.parquet         your closes: ts, symbol, close
 ```
 
-## Disclaimer
-
-These are research and analysis tools, not trading advice. Past performance does not predict
-future returns.
